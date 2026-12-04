@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Линия | Каталог постеров</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body><header class="top"><a class="brand" href="#collection">Линия<span>.</span></a><nav aria-label="Главное меню"><a href="#collection">Коллекция</a><button type="button" class="quiet" id="account">Войти</button></nav></header>
+<main id="collection"><section class="intro"><div><p class="eyebrow">Мастерская печатной графики</p><h1>Каталог постеров</h1></div><p class="desc">Геометрия, цвет и ритм линии. Выберите работу, чтобы посмотреть детали и отзывы.</p></section>
+<div class="bar"><span id="count" aria-live="polite">Загрузка каталога…</span><button type="button" id="new" hidden>Добавить постер</button></div>
+<p role="status" id="status"></p><section id="cards" class="gallery" aria-label="Работы мастерской"></section></main>
+<footer><span>Линия. Студия печатной графики</span><a href="#collection">К коллекции ↑</a></footer>
+<dialog id="dialog" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title"></h2><button class="close" type="button" id="close" aria-label="Закрыть">×</button></div><div id="body"></div><p id="feedback" role="status"></p></dialog>
+</body></html>
